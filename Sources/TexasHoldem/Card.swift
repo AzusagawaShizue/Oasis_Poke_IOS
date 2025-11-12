@@ -46,6 +46,10 @@ public struct Deck {
         cards = shuffled ? c.shuffled() : c
     }
 
+    public init(cards: [Card]) {
+        self.cards = cards
+    }
+
     public mutating func draw() -> Card? {
         if cards.isEmpty { return nil }
         return cards.removeLast()

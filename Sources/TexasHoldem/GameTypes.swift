@@ -8,6 +8,20 @@ public enum Street: Int, Codable {
     case showdown = 4
 }
 
+public enum GameState: Int, Codable {
+    case idle = 0
+    case preflopDeal
+    case preflopBet
+    case flopDeal
+    case flopBet
+    case turnDeal
+    case turnBet
+    case riverDeal
+    case riverBet
+    case showdown
+    case handEnd
+}
+
 public struct Player: Identifiable, Hashable {
     public let id: String
     public var seat: Int
@@ -16,6 +30,7 @@ public struct Player: Identifiable, Hashable {
     public var folded: Bool
     public var allIn: Bool
     public var committed: Int
+    public var roundCommitted: Int
 
     public init(id: String, seat: Int, stack: Int) {
         self.id = id
@@ -25,6 +40,7 @@ public struct Player: Identifiable, Hashable {
         self.folded = false
         self.allIn = false
         self.committed = 0
+        self.roundCommitted = 0
     }
 }
 

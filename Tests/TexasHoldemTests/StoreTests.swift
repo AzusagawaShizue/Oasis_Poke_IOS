@@ -29,4 +29,21 @@ final class StoreTests: XCTestCase {
         rt.emit(.payouts([Payout(id: "A", amount: 100)]))
         XCTAssertEqual(store.payouts.first?.amount, 100)
     }
+
+    func testStartGameMyTurn() {
+        let rt = MockRealtime()
+        let store = TexasHoldemStore(realtime: rt)
+        store.startGame()
+        let mySeat = store.table?.players.first(where: { $0.id == "A" })?.seat
+        XCTAssertEqual(store.toActSeat, mySeat)
+    }
+
+    func testNotTurnActionIgnored() {
+        let rt = MockRealtime()
+        let store = TexasHoldemStore(realtime: rt)
+        store.startGame()
+        store.onAction(kind: "call", amount: nil)
+        store.onAction(kind: "call", amount: nil)
+        XCTAssertEqual(store.message, "未到你行动")
+    }
 }

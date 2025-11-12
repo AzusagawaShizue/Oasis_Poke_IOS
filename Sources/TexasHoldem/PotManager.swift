@@ -13,11 +13,8 @@ public struct PotManager {
             var elig = Set<String>()
             for (pid, contrib) in active {
                 let contribToSegment = max(0, min(contrib, cap) - prevCap)
-                if contribToSegment > 0 {
-                    amt += contribToSegment
-                    if contrib >= cap { elig.insert(pid) }
-                    else { elig.insert(pid) }
-                }
+                if contribToSegment > 0 { amt += contribToSegment }
+                if contrib >= cap { elig.insert(pid) }
             }
             if amt > 0 { pots.append(Pot(amount: amt, eligible: elig)) }
             prevCap = cap
@@ -28,14 +25,11 @@ public struct PotManager {
             var elig = Set<String>()
             for (pid, contrib) in active {
                 let seg = max(0, contrib - prevCap)
-                if seg > 0 {
-                    amt += seg
-                    elig.insert(pid)
-                }
+                if seg > 0 { amt += seg }
+                if contrib >= maxContrib { elig.insert(pid) }
             }
             if amt > 0 { pots.append(Pot(amount: amt, eligible: elig)) }
         }
         return pots
     }
 }
-

@@ -1,0 +1,20 @@
+{
+  "meta": {"name": "seat_order_6p", "description": "6人桌起手行动者为UTG"},
+  "initial": {
+    "dealerIndex": 0,
+    "smallBlind": 5,
+    "bigBlind": 10,
+    "players": [
+      {"id":"A","seat":0,"stack":100},
+      {"id":"B","seat":1,"stack":100},
+      {"id":"C","seat":2,"stack":100},
+      {"id":"D","seat":3,"stack":100},
+      {"id":"E","seat":4,"stack":100},
+      {"id":"F","seat":5,"stack":100}
+    ]
+  },
+  "steps": [
+    {"type": "checkpoint", "payload": {"expected": {"toActId": "D"}}}
+  ]
+}
+

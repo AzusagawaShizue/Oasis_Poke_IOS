@@ -1,0 +1,17 @@
+{
+  "meta": {"name": "all_fold_json", "description": "仅剩一人胜出"},
+  "initial": {
+    "dealerIndex": 0,
+    "smallBlind": 5,
+    "bigBlind": 10,
+    "players": [
+      {"id":"A","seat":0,"stack":100},
+      {"id":"B","seat":1,"stack":100}
+    ]
+  },
+  "steps": [
+    {"type": "action", "payload": {"actorId": "B", "type": "fold"}},
+    {"type": "checkpoint", "payload": {"expected": {"street": 4}}}
+  ]
+}
+

@@ -121,10 +121,12 @@ public struct HandEvaluator {
         }
         if bestHigh == nil {
             let vals = Array(s).sorted()
-            for i in 0..<(vals.count - 4) {
-                let window = Array(vals[i..<(i+5)])
-                if window[0]+4 == window[4] && Set(window).count == 5 {
-                    bestHigh = window[4]
+            if vals.count >= 5 {
+                for i in 0..<(vals.count - 4) {
+                    let window = Array(vals[i..<(i+5)])
+                    if window[0]+4 == window[4] && Set(window).count == 5 {
+                        bestHigh = window[4]
+                    }
                 }
             }
         }

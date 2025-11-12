@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/master.swiftdeps"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/AdvancedCasesTests.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/LoadAndRunTests.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.dia"
+  }
+}

@@ -11,11 +11,13 @@ public enum ActionType {
 public struct ActionResult {
     public var applied: Bool
     public var error: String?
+    public init(applied: Bool, error: String? = nil) { self.applied = applied; self.error = error }
 }
 
 public struct BettingRules {
     public var minRaise: Int
     public var bigBlind: Int
+    public init(minRaise: Int, bigBlind: Int) { self.minRaise = minRaise; self.bigBlind = bigBlind }
 }
 
 public extension Table {
@@ -66,4 +68,3 @@ public extension Table {
         }
     }
 }
-

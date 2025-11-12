@@ -21,6 +21,223 @@
 
   ],
   "swiftCommands" : {
+    "C.TestKitCLI-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/sources",
+      "importPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TestKitCLI/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldemTestKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "TestKitCLI",
+      "moduleOutputPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TestKitCLI.swiftmodule",
+      "objects" : [
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "TestKitCLI_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "poke"
+      ],
+      "outputFileMapPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TestKitCLI.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/yqg/Documents/Oasis/poke/Sources/TestKitCLI/main.swift"
+      ],
+      "tempsPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.TestKitTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/sources",
+      "importPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/AdvancedCasesTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/LoadAndRunTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldemTestKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldem.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "TestKitTests",
+      "moduleOutputPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TestKitTests.swiftmodule",
+      "objects" : [
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "poke"
+      ],
+      "outputFileMapPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TestKitTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/AdvancedCasesTests.swift",
+        "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/LoadAndRunTests.swift"
+      ],
+      "tempsPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build",
+      "wholeModuleOptimization" : false
+    },
     "C.TexasHoldem-arm64-apple-macosx26.0-debug.module" : {
       "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
       "fileList" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/sources",
@@ -76,6 +293,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/TableEngine.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
         },
         {
@@ -98,7 +319,8 @@
         "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient.swift.o",
         "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS.swift.o",
         "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store.swift.o",
-        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.swift.o"
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.swift.o"
       ],
       "otherArguments" : [
         "-target",
@@ -208,6 +430,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldem.swiftmodule"
         }
       ],
@@ -224,7 +450,8 @@
         "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/RealtimeClient.swift",
         "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/RealtimeClientIOS.swift",
         "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Store.swift",
-        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Table.swift"
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Table.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/TableEngine.swift"
       ],
       "tempsPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build",
       "wholeModuleOptimization" : false
@@ -245,6 +472,10 @@
         {
           "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldemTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TestKitTests.swiftmodule"
         },
         {
           "kind" : "file",
@@ -331,11 +562,177 @@
       "tempsPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build",
       "wholeModuleOptimization" : false
     },
+    "C.TexasHoldemTestKit-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/sources",
+      "importPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/BatchRunner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/DeckInjection.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/ReportGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCaseCodec.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestLogger.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestRunner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldem.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "TexasHoldemTestKit",
+      "moduleOutputPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldemTestKit.swiftmodule",
+      "objects" : [
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/BatchRunner.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/DeckInjection.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/ReportGenerator.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCase.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCaseCodec.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestLogger.swift.o",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestRunner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/include/TexasHoldemTestKit-Swift.h",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "poke"
+      ],
+      "outputFileMapPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/BatchRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/DeckInjection.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/ReportGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCaseCodec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestLogger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldemTestKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/BatchRunner.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/DeckInjection.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/ReportGenerator.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCase.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCaseCodec.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestLogger.swift",
+        "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestRunner.swift"
+      ],
+      "tempsPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build",
+      "wholeModuleOptimization" : false
+    },
     "C.TexasHoldemTests-arm64-apple-macosx26.0-debug.module" : {
       "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
       "fileList" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/sources",
       "importPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
       "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/FlowEngineTests.swift"
+        },
         {
           "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/GameEngineTests.swift"
@@ -369,6 +766,7 @@
       "moduleName" : "TexasHoldemTests",
       "moduleOutputPath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules/TexasHoldemTests.swiftmodule",
       "objects" : [
+        "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/FlowEngineTests.swift.o",
         "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests.swift.o",
         "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/HandEvaluatorTests.swift.o",
         "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/ProtocolTests.swift.o",
@@ -433,6 +831,10 @@
       "outputs" : [
         {
           "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/FlowEngineTests.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests.swift.o"
         },
         {
@@ -454,6 +856,7 @@
       ],
       "prepareForIndexing" : false,
       "sources" : [
+        "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/FlowEngineTests.swift",
         "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/GameEngineTests.swift",
         "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/HandEvaluatorTests.swift",
         "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/ProtocolTests.swift",
@@ -609,6 +1012,140 @@
 
   },
   "swiftTargetScanArgs" : {
+    "TestKitCLI" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TestKitCLI",
+      "-package-name",
+      "poke",
+      "-c",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TestKitCLI/main.swift",
+      "-I",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "TestKitCLI_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "poke",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "TestKitTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TestKitTests",
+      "-package-name",
+      "poke",
+      "-c",
+      "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/AdvancedCasesTests.swift",
+      "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/LoadAndRunTests.swift",
+      "-I",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "poke",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
     "TexasHoldem" : [
       "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
       "-module-name",
@@ -628,6 +1165,7 @@
       "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/RealtimeClientIOS.swift",
       "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Store.swift",
       "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Table.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/TableEngine.swift",
       "-I",
       "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
       "-target",
@@ -754,6 +1292,79 @@
       "-driver-use-frontend-path",
       "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
     ],
+    "TexasHoldemTestKit" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TexasHoldemTestKit",
+      "-package-name",
+      "poke",
+      "-c",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/BatchRunner.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/DeckInjection.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/ReportGenerator.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCase.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCaseCodec.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestLogger.swift",
+      "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestRunner.swift",
+      "-I",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/include/TexasHoldemTestKit-Swift.h",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "poke",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
     "TexasHoldemTests" : [
       "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
       "-module-name",
@@ -761,6 +1372,7 @@
       "-package-name",
       "poke",
       "-c",
+      "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/FlowEngineTests.swift",
       "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/GameEngineTests.swift",
       "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/HandEvaluatorTests.swift",
       "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/ProtocolTests.swift",
@@ -896,11 +1508,24 @@
     ]
   },
   "targetDependencyMap" : {
+    "TestKitCLI" : [
+      "TexasHoldemTestKit",
+      "TexasHoldem"
+    ],
+    "TestKitTests" : [
+      "TexasHoldemTestKit",
+      "TexasHoldem"
+    ],
     "TexasHoldem" : [
 
     ],
     "TexasHoldemPackageTests" : [
+      "TestKitTests",
+      "TexasHoldemTestKit",
       "TexasHoldemTests",
+      "TexasHoldem"
+    ],
+    "TexasHoldemTestKit" : [
       "TexasHoldem"
     ],
     "TexasHoldemTests" : [
@@ -932,6 +1557,146 @@
     }
   },
   "writeCommands" : {
+    "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI-entitlement.plist"
+    },
+    "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TestKitCLI/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/sources"
+    },
+    "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Actions.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Card.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/GameTypes.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandEvaluator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandRank.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/MockRealtime.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/PotManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Protocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/BatchRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/DeckInjection.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/ReportGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCaseCodec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestLogger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestRunner.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitCLI.product/Objects.LinkFileList"
+    },
+    "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/AdvancedCasesTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TestKitTests/LoadAndRunTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/sources"
+    },
     "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/sources" : {
       "alwaysOutOfDate" : false,
       "inputs" : [
@@ -986,6 +1751,10 @@
         {
           "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Table.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/TableEngine.swift"
         }
       ],
       "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/sources"
@@ -1010,6 +1779,14 @@
         {
           "kind" : "virtual",
           "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/AdvancedCasesTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TestKitTests.build/LoadAndRunTests.swift.o"
         },
         {
           "kind" : "file",
@@ -1061,7 +1838,43 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/BatchRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/DeckInjection.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/ReportGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestCaseCodec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestLogger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/TestRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/FlowEngineTests.swift.o"
         },
         {
           "kind" : "file",
@@ -1082,12 +1895,54 @@
       ],
       "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.product/Objects.LinkFileList"
     },
+    "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/BatchRunner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/DeckInjection.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/ReportGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestCaseCodec.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestLogger.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemTestKit/TestRunner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTestKit.build/sources"
+    },
     "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/sources" : {
       "alwaysOutOfDate" : false,
       "inputs" : [
         {
           "kind" : "virtual",
           "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/FlowEngineTests.swift"
         },
         {
           "kind" : "file",

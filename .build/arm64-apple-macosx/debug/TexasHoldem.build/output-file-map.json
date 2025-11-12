@@ -85,5 +85,12 @@
     "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table~partial.swiftmodule",
     "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.swiftdeps",
     "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/TableEngine.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/TableEngine.dia"
   }
 }
