@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/master.swiftdeps"
+  },
+  "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/runner.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemPackageTests.build/runner.dia"
+  }
+}

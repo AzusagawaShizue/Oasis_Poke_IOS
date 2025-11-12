@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/master.swiftdeps"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/GameEngineTests.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/GameEngineTests.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/HandEvaluatorTests.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/HandEvaluatorTests.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/HandEvaluatorTests.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/HandEvaluatorTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/HandEvaluatorTests.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/HandEvaluatorTests.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/ProtocolTests.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/ProtocolTests.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/ProtocolTests.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/ProtocolTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/ProtocolTests.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/ProtocolTests.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Tests/TexasHoldemTests/StoreTests.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/StoreTests.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/StoreTests.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/StoreTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/StoreTests.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemTests.build/StoreTests.dia"
+  }
+}

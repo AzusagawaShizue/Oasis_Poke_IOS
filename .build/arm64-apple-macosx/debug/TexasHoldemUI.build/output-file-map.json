@@ -1,0 +1,40 @@
+{
+  "": {
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/master.swiftdeps"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemUI/CardView.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/CardView.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/CardView.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/CardView~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/CardView.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/CardView.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemUI/LobbyView.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/LobbyView.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/LobbyView.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/LobbyView~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/LobbyView.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/LobbyView.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemUI/PlayerSeatView.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/PlayerSeatView.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/PlayerSeatView.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/PlayerSeatView~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/PlayerSeatView.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/PlayerSeatView.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemUI/RootView.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/RootView.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/RootView.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/RootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/RootView.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/RootView.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldemUI/TableView.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/TableView.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/TableView.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/TableView~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/TableView.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldemUI.build/TableView.dia"
+  }
+}

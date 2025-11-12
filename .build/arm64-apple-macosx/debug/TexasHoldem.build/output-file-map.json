@@ -1,0 +1,89 @@
+{
+  "": {
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/master.swiftdeps"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Actions.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Actions.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Actions.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Actions~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Actions.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Actions.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Card.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Card.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Card.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Card~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Card.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Card.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/GameTypes.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/GameTypes.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/GameTypes.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/GameTypes~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/GameTypes.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/GameTypes.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/HandEvaluator.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandEvaluator.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandEvaluator.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandEvaluator~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandEvaluator.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandEvaluator.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/HandRank.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandRank.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandRank.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandRank~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandRank.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/HandRank.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/MockRealtime.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/MockRealtime.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/MockRealtime.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/MockRealtime~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/MockRealtime.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/MockRealtime.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/PotManager.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/PotManager.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/PotManager.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/PotManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/PotManager.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/PotManager.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Protocol.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Protocol.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Protocol.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Protocol~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Protocol.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Protocol.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/RealtimeClient.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClient.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/RealtimeClientIOS.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/RealtimeClientIOS.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Store.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Store.dia"
+  },
+  "/Users/yqg/Documents/Oasis/poke/Sources/TexasHoldem/Table.swift": {
+    "dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.d",
+    "object": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.swift.o",
+    "swiftmodule": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table~partial.swiftmodule",
+    "swift-dependencies": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.swiftdeps",
+    "diagnostics": "/Users/yqg/Documents/Oasis/poke/.build/arm64-apple-macosx/debug/TexasHoldem.build/Table.dia"
+  }
+}
